@@ -1,4 +1,4 @@
-# ARIA — Competitor Intelligence Agent
+# Competitor Intelligence Agent
 
 AI-powered competitive analysis for startups. Built with React + Express + Claude API.
 
